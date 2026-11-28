@@ -49129,6 +49129,584 @@
      }
     }
    }
+  },
+  {
+   "saved_at": "2026-11-28T21:27:49",
+   "regions": {
+    "老澳": {
+     "live_hits": {
+      "closed_issues": 16,
+      "2of2": {
+       "20": {
+        "hit_rate": 0.0125,
+        "hits": 4,
+        "groups": 320,
+        "issues_with_hit": 4
+       },
+       "40": {
+        "hit_rate": 0.0175,
+        "hits": 7,
+        "groups": 400,
+        "issues_with_hit": 4
+       },
+       "60": {
+        "hit_rate": 0.0083,
+        "hits": 5,
+        "groups": 600,
+        "issues_with_hit": 5
+       }
+      },
+      "3of3": {
+       "hit_rate": 0.0,
+       "hits": 0,
+       "groups": 320,
+       "issues_with_hit": 0
+      },
+      "3of2": {
+       "hit_rate": 0.0375,
+       "hits": 12,
+       "groups": 320,
+       "issues_with_hit": 9
+      },
+      "special_hit": {
+       "hit_rate": 0.0625,
+       "hits": 1,
+       "issues": 16
+      },
+      "zodiac": {
+       "1xiao": {
+        "hit_rate": 0.25,
+        "hits": 4,
+        "issues": 16
+       },
+       "2xiao": {
+        "hit_rate": 0.125,
+        "hits": 2,
+        "issues": 16
+       },
+       "3xiao": {
+        "hit_rate": 0.0,
+        "hits": 0,
+        "issues": 16
+       },
+       "4xiao": {
+        "hit_rate": 0.0,
+        "hits": 0,
+        "issues": 16
+       },
+       "5xiao": {
+        "hit_rate": 0.0,
+        "hits": 0,
+        "issues": 16
+       }
+      },
+      "tail": {
+       "0wei": {
+        "hit_rate": 0.625,
+        "hits": 10,
+        "issues": 16
+       },
+       "1_9wei": {
+        "hit_rate": 0.25,
+        "hits": 4,
+        "issues": 16
+       },
+       "2wei": {
+        "hit_rate": 0.6875,
+        "hits": 11,
+        "issues": 16
+       },
+       "3wei": {
+        "hit_rate": 0.125,
+        "hits": 2,
+        "issues": 16
+       },
+       "4wei": {
+        "hit_rate": 0.0625,
+        "hits": 1,
+        "issues": 16
+       },
+       "5wei": {
+        "hit_rate": 0.0,
+        "hits": 0,
+        "issues": 16
+       }
+      },
+      "not_hit": {
+       "5": {
+        "hit_rate": 0.3125,
+        "hits": 5,
+        "issues": 16
+       },
+       "6": {
+        "hit_rate": 0.5,
+        "hits": 8,
+        "issues": 16
+       },
+       "7": {
+        "hit_rate": 0.25,
+        "hits": 4,
+        "issues": 16
+       },
+       "8": {
+        "hit_rate": 0.1875,
+        "hits": 3,
+        "issues": 16
+       },
+       "9": {
+        "hit_rate": 0.0625,
+        "hits": 1,
+        "issues": 16
+       },
+       "10": {
+        "hit_rate": 0.3125,
+        "hits": 5,
+        "issues": 16
+       }
+      }
+     },
+     "ai_live_hits": {
+      "closed_issues": 16,
+      "rebuilt": 9,
+      "main": {
+       "hit_rate": 0.0729,
+       "avg_hit": 0.44,
+       "hits": 7,
+       "total": 96,
+       "issues_with_hit": 4
+      },
+      "special_hit": {
+       "hit_rate": 0.0625,
+       "hits": 1,
+       "issues": 16
+      },
+      "zodiac_hit": {
+       "hit_rate": 0.125,
+       "hits": 2,
+       "issues": 16
+      },
+      "top10_hit": {
+       "hit_rate": 0.125,
+       "hits": 2,
+       "issues": 16
+      },
+      "2of2": {
+       "hit_rate": 0.0156,
+       "hits": 5,
+       "groups": 320,
+       "issues_with_hit": 3
+      },
+      "3of3": {
+       "hit_rate": 0.0,
+       "hits": 0,
+       "groups": 320,
+       "issues_with_hit": 0
+      }
+     },
+     "backtest": {
+      "2of2": {
+       "issues": 930,
+       "total_groups": 18600,
+       "total_hits": 215,
+       "hit_rate": 0.0116,
+       "issues_with_hit": 193,
+       "best_hits": 3,
+       "best_issue": "2026132"
+      },
+      "3of3": {
+       "issues": 930,
+       "total_groups": 18600,
+       "total_hits": 17,
+       "hit_rate": 0.0009,
+       "issues_with_hit": 16,
+       "best_hits": 2,
+       "best_issue": "2025088"
+      }
+     }
+    },
+    "澳门": {
+     "live_hits": {
+      "closed_issues": 97,
+      "2of2": {
+       "20": {
+        "hit_rate": 0.0144,
+        "hits": 28,
+        "groups": 1940,
+        "issues_with_hit": 22
+       },
+       "40": {
+        "hit_rate": 0.0095,
+        "hits": 35,
+        "groups": 3680,
+        "issues_with_hit": 28
+       },
+       "60": {
+        "hit_rate": 0.0152,
+        "hits": 84,
+        "groups": 5520,
+        "issues_with_hit": 56
+       }
+      },
+      "3of3": {
+       "hit_rate": 0.0015,
+       "hits": 3,
+       "groups": 1940,
+       "issues_with_hit": 3
+      },
+      "3of2": {
+       "hit_rate": 0.0294,
+       "hits": 57,
+       "groups": 1940,
+       "issues_with_hit": 42
+      },
+      "special_hit": {
+       "hit_rate": 0.0206,
+       "hits": 2,
+       "issues": 97
+      },
+      "zodiac": {
+       "1xiao": {
+        "hit_rate": 0.5361,
+        "hits": 52,
+        "issues": 97
+       },
+       "2xiao": {
+        "hit_rate": 0.2062,
+        "hits": 20,
+        "issues": 97
+       },
+       "3xiao": {
+        "hit_rate": 0.1031,
+        "hits": 10,
+        "issues": 97
+       },
+       "4xiao": {
+        "hit_rate": 0.0309,
+        "hits": 3,
+        "issues": 97
+       },
+       "5xiao": {
+        "hit_rate": 0.0206,
+        "hits": 2,
+        "issues": 97
+       }
+      },
+      "tail": {
+       "0wei": {
+        "hit_rate": 0.4845,
+        "hits": 47,
+        "issues": 97
+       },
+       "1_9wei": {
+        "hit_rate": 0.2474,
+        "hits": 24,
+        "issues": 97
+       },
+       "2wei": {
+        "hit_rate": 0.1856,
+        "hits": 18,
+        "issues": 97
+       },
+       "3wei": {
+        "hit_rate": 0.1237,
+        "hits": 12,
+        "issues": 97
+       },
+       "4wei": {
+        "hit_rate": 0.0619,
+        "hits": 6,
+        "issues": 97
+       },
+       "5wei": {
+        "hit_rate": 0.0309,
+        "hits": 3,
+        "issues": 97
+       }
+      },
+      "not_hit": {
+       "5": {
+        "hit_rate": 0.4227,
+        "hits": 41,
+        "issues": 97
+       },
+       "6": {
+        "hit_rate": 0.4433,
+        "hits": 43,
+        "issues": 97
+       },
+       "7": {
+        "hit_rate": 0.3402,
+        "hits": 33,
+        "issues": 97
+       },
+       "8": {
+        "hit_rate": 0.1959,
+        "hits": 19,
+        "issues": 97
+       },
+       "9": {
+        "hit_rate": 0.2062,
+        "hits": 20,
+        "issues": 97
+       },
+       "10": {
+        "hit_rate": 0.1237,
+        "hits": 12,
+        "issues": 97
+       }
+      }
+     },
+     "ai_live_hits": {
+      "closed_issues": 97,
+      "rebuilt": 8,
+      "main": {
+       "hit_rate": 0.1134,
+       "avg_hit": 0.68,
+       "hits": 66,
+       "total": 582,
+       "issues_with_hit": 50
+      },
+      "special_hit": {
+       "hit_rate": 0.0206,
+       "hits": 2,
+       "issues": 97
+      },
+      "zodiac_hit": {
+       "hit_rate": 0.2887,
+       "hits": 28,
+       "issues": 97
+      },
+      "top10_hit": {
+       "hit_rate": 0.2062,
+       "hits": 20,
+       "issues": 97
+      },
+      "2of2": {
+       "hit_rate": 0.017,
+       "hits": 33,
+       "groups": 1940,
+       "issues_with_hit": 29
+      },
+      "3of3": {
+       "hit_rate": 0.0005,
+       "hits": 1,
+       "groups": 1940,
+       "issues_with_hit": 1
+      }
+     },
+     "backtest": {
+      "2of2": {
+       "issues": 994,
+       "total_groups": 19880,
+       "total_hits": 284,
+       "hit_rate": 0.0143,
+       "issues_with_hit": 247,
+       "best_hits": 4,
+       "best_issue": "2026124"
+      },
+      "3of3": {
+       "issues": 994,
+       "total_groups": 19880,
+       "total_hits": 22,
+       "hit_rate": 0.0011,
+       "issues_with_hit": 22,
+       "best_hits": 1,
+       "best_issue": "2024094"
+      }
+     }
+    },
+    "香港": {
+     "live_hits": {
+      "closed_issues": 33,
+      "2of2": {
+       "20": {
+        "hit_rate": 0.0045,
+        "hits": 3,
+        "groups": 660,
+        "issues_with_hit": 3
+       },
+       "40": {
+        "hit_rate": 0.0145,
+        "hits": 18,
+        "groups": 1240,
+        "issues_with_hit": 15
+       },
+       "60": {
+        "hit_rate": 0.0145,
+        "hits": 27,
+        "groups": 1860,
+        "issues_with_hit": 19
+       }
+      },
+      "3of3": {
+       "hit_rate": 0.0,
+       "hits": 0,
+       "groups": 660,
+       "issues_with_hit": 0
+      },
+      "3of2": {
+       "hit_rate": 0.0364,
+       "hits": 24,
+       "groups": 660,
+       "issues_with_hit": 17
+      },
+      "special_hit": {
+       "hit_rate": 0.0,
+       "hits": 0,
+       "issues": 33
+      },
+      "zodiac": {
+       "1xiao": {
+        "hit_rate": 0.3636,
+        "hits": 12,
+        "issues": 33
+       },
+       "2xiao": {
+        "hit_rate": 0.1212,
+        "hits": 4,
+        "issues": 33
+       },
+       "3xiao": {
+        "hit_rate": 0.0303,
+        "hits": 1,
+        "issues": 33
+       },
+       "4xiao": {
+        "hit_rate": 0.0,
+        "hits": 0,
+        "issues": 33
+       },
+       "5xiao": {
+        "hit_rate": 0.0,
+        "hits": 0,
+        "issues": 33
+       }
+      },
+      "tail": {
+       "0wei": {
+        "hit_rate": 0.4848,
+        "hits": 16,
+        "issues": 33
+       },
+       "1_9wei": {
+        "hit_rate": 0.4545,
+        "hits": 15,
+        "issues": 33
+       },
+       "2wei": {
+        "hit_rate": 0.1818,
+        "hits": 6,
+        "issues": 33
+       },
+       "3wei": {
+        "hit_rate": 0.303,
+        "hits": 10,
+        "issues": 33
+       },
+       "4wei": {
+        "hit_rate": 0.0909,
+        "hits": 3,
+        "issues": 33
+       },
+       "5wei": {
+        "hit_rate": 0.0303,
+        "hits": 1,
+        "issues": 33
+       }
+      },
+      "not_hit": {
+       "5": {
+        "hit_rate": 0.4242,
+        "hits": 14,
+        "issues": 33
+       },
+       "6": {
+        "hit_rate": 0.3333,
+        "hits": 11,
+        "issues": 33
+       },
+       "7": {
+        "hit_rate": 0.3333,
+        "hits": 11,
+        "issues": 33
+       },
+       "8": {
+        "hit_rate": 0.1818,
+        "hits": 6,
+        "issues": 33
+       },
+       "9": {
+        "hit_rate": 0.2121,
+        "hits": 7,
+        "issues": 33
+       },
+       "10": {
+        "hit_rate": 0.0909,
+        "hits": 3,
+        "issues": 33
+       }
+      }
+     },
+     "ai_live_hits": {
+      "closed_issues": 33,
+      "rebuilt": 3,
+      "main": {
+       "hit_rate": 0.1212,
+       "avg_hit": 0.73,
+       "hits": 24,
+       "total": 198,
+       "issues_with_hit": 16
+      },
+      "special_hit": {
+       "hit_rate": 0.0,
+       "hits": 0,
+       "issues": 33
+      },
+      "zodiac_hit": {
+       "hit_rate": 0.1515,
+       "hits": 5,
+       "issues": 33
+      },
+      "top10_hit": {
+       "hit_rate": 0.1818,
+       "hits": 6,
+       "issues": 33
+      },
+      "2of2": {
+       "hit_rate": 0.0167,
+       "hits": 11,
+       "groups": 660,
+       "issues_with_hit": 10
+      },
+      "3of3": {
+       "hit_rate": 0.0,
+       "hits": 0,
+       "groups": 660,
+       "issues_with_hit": 0
+      }
+     },
+     "backtest": {
+      "2of2": {
+       "issues": 340,
+       "total_groups": 6800,
+       "total_hits": 82,
+       "hit_rate": 0.0121,
+       "issues_with_hit": 71,
+       "best_hits": 2,
+       "best_issue": "2024047"
+      },
+      "3of3": {
+       "issues": 340,
+       "total_groups": 6800,
+       "total_hits": 4,
+       "hit_rate": 0.0006,
+       "issues_with_hit": 4,
+       "best_hits": 1,
+       "best_issue": "2025017"
+      }
+     }
+    }
+   }
   }
  ]
 }
